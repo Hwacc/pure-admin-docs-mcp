@@ -1,4 +1,4 @@
-# docs-mcp-server
+# docs-mcp-server(pure-admin-docs)
 
 MCP 文档服务器，从 GitHub 仓库同步 Markdown 文档并为 AI Agent 提供搜索、阅读等服务。
 
