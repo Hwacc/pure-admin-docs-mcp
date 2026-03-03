@@ -1,0 +1,5 @@
+node_modules/
+dist/
+docs-cache/
+.embeddings-cache.json
+.env

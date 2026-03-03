@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "docs-server": {
+      "command": "bun",
+      "args": ["./docs-mcp-server/src/index.ts"],
+      "env": {
+        "DOCS_REPO_URL": "https://github.com/pure-admin/pure-admin-doc",
+        "DOCS_BRANCH": "master"
+      }
+    }
+  }
+}
